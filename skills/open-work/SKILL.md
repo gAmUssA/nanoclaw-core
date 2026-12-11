@@ -5,6 +5,8 @@ description: Durable queue of owner-accepted work that survives session resets a
 
 # open-work Skill
 
+Use this skill only in interactive main or trusted chats with a writable group workspace.
+
 Process steps in order. Do not skip ahead.
 
 Keeps owner-accepted work in `/workspace/group/open-work.json`, outside the context, so a reset or a newer message cannot sink it. Session tasks and compaction summaries are not durable; this file is.

@@ -4,6 +4,7 @@ alwaysApply: true
 
 # Open Work — Accepted Work Never Sinks
 
+- Apply this rule only in interactive main or trusted chats. Skip it in untrusted chats and scheduled or maintenance runs.
 - Queue helper: `Skill(skill: "open-work")` owns the `add`, `done` and `list` commands and their output and failure contract.
 - When the owner accepts work that won't finish in the current turn — a tapped «Начинай», «Переделать» or «Да» that starts multi-step work, or a direct request — run `add` before starting it, with the owner message id or card number as the ref.
 - Run `done` only after the last step is delivered and verified.
